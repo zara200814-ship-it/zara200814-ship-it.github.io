@@ -1335,8 +1335,41 @@ html.glow-mode .quick-actions-card {
   transition: transform 350ms ease;
 }
 
+.hour-of-code-image-frame {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  background: color-mix(in srgb, var(--accent) 12%, var(--surface));
+}
+
+.project-image--hour-of-code {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 80.5%;
+  height: 133.333%;
+  max-width: none;
+  aspect-ratio: auto;
+  object-fit: cover;
+  object-position: center 20%;
+  margin: 0;
+  transform: translate(-50%, -50%) rotate(-90deg);
+}
+
+.project-image--robotics {
+  object-position: 50% 15%;
+}
+
 .project-card:hover .project-image {
   transform: scale(1.04);
+}
+
+.project-card:hover .project-image--hour-of-code {
+  transform: translate(-50%, -50%) rotate(-90deg);
 }
 
 .project-placeholder {
